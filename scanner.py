@@ -924,7 +924,7 @@ def radar_html(ctx):
 
 def summary_md(ctx, url=""):
     """Short daily digest (GitHub issue body -> phone notification)."""
-    L = [f"**Bottleneck scan {ctx['generated']}**" + (f" — [full report]({url})" if url else ""), ""]
+    L = [f"**Notes {ctx['generated']}**" + (f" — [full report]({url})" if url else ""), ""]
     hot = [n for n in ctx.get("needs") or [] if n["stage"] in ("fired", "building")][:8]
     if hot:
         L.append("### Needs picking up in SEC filings")
@@ -985,7 +985,7 @@ def build_html(ctx):
     p = []
     p.append(f"<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
              f"<meta name=robots content='noindex,nofollow'><title>Notes</title><style>{CSS}</style></head><body><main>")
-    p.append(f"<h1>Bottleneck Scanner</h1><div class=muted>Generated {now} · {ctx['n_recent']} recent / {ctx['n_base']} baseline bottleneck headlines · "
+    p.append(f"<h1>Notes</h1><div class=muted>Generated {now} · {ctx['n_recent']} recent / {ctx['n_base']} baseline bottleneck headlines · "
              f"{ctx['n_companies']} companies scored · free data: Google News RSS + Yahoo Finance · not investment advice</div>")
 
     p.append(radar_html(ctx))
