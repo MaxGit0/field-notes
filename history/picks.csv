@@ -16,3 +16,6 @@ date,symbol,verdict,price,need,score
 2027-01-01,SEDG,"quality ok, wait entry",19.69,800V DC rack power & GaN/SiC · new in filings,55.0
 2027-01-01,XPEV,"quality ok, wait entry",9.3,Edge AI compute & vision,46.8
 2027-01-01,IFX.DE,"quality ok, wait entry",49.435,800V DC rack power & GaN/SiC,45.0
+2027-01-01,STMMI.MI,"quality ok, wait entry",42.08,800V DC rack power & GaN/SiC,55.0
+2027-01-01,2308.TW,"quality ok, wait entry",1115.0,800V DC rack power & GaN/SiC,47.0
+2027-01-01,VRT,"quality ok, wait entry",176.13,800V DC rack power & GaN/SiC,47.0
