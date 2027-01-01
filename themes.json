@@ -1,0 +1,131 @@
+{
+  "_comment": "Known bottleneck themes. Add your own: name, news keywords (used to measure news momentum), and tickers per region. Yahoo Finance ticker suffixes: .PA Paris, .DE Xetra, .AS Amsterdam, .MI Milan, .ST Stockholm, .OL Oslo, .CO Copenhagen, .HE Helsinki, .SW Swiss, .L London, .WA Warsaw, .T Tokyo, .KS/.KQ Korea, .TW/.TWO Taiwan, .SS/.SZ China, .HK Hong Kong, .AX Australia, .TO Toronto.",
+  "themes": [
+    {
+      "name": "AI optical interconnect & photonics",
+      "keywords": ["optical transceiver", "800G", "1.6T", "co-packaged optics", "silicon photonics", "laser shortage", "indium phosphide"],
+      "tickers": {
+        "US": ["AAOI", "COHR", "LITE", "FN", "CIEN", "CRDO", "ALAB", "MRVL", "POET", "LWLG"],
+        "EU": ["SOI.PA", "AIXA.DE", "SIVE.ST", "IQE.L"],
+        "ASIA": ["300308.SZ", "300502.SZ", "002281.SZ", "5802.T", "5803.T", "3081.TWO"]
+      }
+    },
+    {
+      "name": "AI power, grid & transformers",
+      "keywords": ["transformer shortage", "grid bottleneck", "power shortage data center", "switchgear", "grid interconnection queue", "high voltage cable"],
+      "tickers": {
+        "US": ["VRT", "ETN", "GEV", "PWR", "POWL", "HUBB", "BE"],
+        "EU": ["SU.PA", "ENR.DE", "PRY.MI", "NEX.PA", "NKT.CO", "ABBN.SW", "SIE.DE"],
+        "ASIA": ["6501.T", "010120.KS", "267260.KS", "298040.KS", "6503.T"]
+      }
+    },
+    {
+      "name": "Nuclear, SMR & uranium fuel",
+      "keywords": ["small modular reactor", "uranium shortage", "HALEU", "enrichment capacity", "nuclear power data center"],
+      "tickers": {
+        "US": ["CCJ", "OKLO", "SMR", "LEU", "BWXT", "NNE", "UEC"],
+        "EU": ["KAP.L", "RR.L", "YCA.L", "FORTUM.HE"],
+        "ASIA": ["034020.KS", "052690.KS", "7011.T", "PDN.AX"]
+      }
+    },
+    {
+      "name": "Data center liquid cooling",
+      "keywords": ["liquid cooling", "immersion cooling", "direct-to-chip cooling", "cooling bottleneck data center"],
+      "tickers": {
+        "US": ["VRT", "MOD", "NVT", "TT", "JCI"],
+        "EU": ["ALFA.ST", "MTRS.ST", "SU.PA"],
+        "ASIA": ["2308.TW", "3017.TW", "3324.TWO", "6230.TW"]
+      }
+    },
+    {
+      "name": "HBM, memory & storage",
+      "keywords": ["HBM shortage", "DRAM shortage", "memory prices", "NAND shortage", "HDD shortage"],
+      "tickers": {
+        "US": ["MU", "WDC", "STX", "SNDK"],
+        "EU": ["BESI.AS"],
+        "ASIA": ["000660.KS", "005930.KS", "042700.KS", "285A.T", "2408.TW"]
+      }
+    },
+    {
+      "name": "Advanced packaging & semicap",
+      "keywords": ["CoWoS capacity", "advanced packaging bottleneck", "hybrid bonding", "glass substrate", "test capacity"],
+      "tickers": {
+        "US": ["AMKR", "ONTO", "CAMT", "KLIC", "AEHR", "FORM"],
+        "EU": ["ASML.AS", "ASM.AS", "SMHN.DE", "BESI.AS"],
+        "ASIA": ["6146.T", "6857.T", "4062.T", "3711.TW", "6223.TWO"]
+      }
+    },
+    {
+      "name": "Cybersecurity",
+      "keywords": ["ransomware attack", "cyberattack", "zero-day", "AI security", "identity security", "data breach"],
+      "tickers": {
+        "US": ["CRWD", "PANW", "ZS", "NET", "S", "FTNT", "OKTA", "TENB", "RPD", "VRNS", "QLYS", "RBRK", "CHKP"],
+        "EU": ["YSN.DE", "FSECURE.HE", "ALLIX.PA", "HO.PA"],
+        "ASIA": ["4704.T", "053800.KQ", "4493.T"]
+      }
+    },
+    {
+      "name": "Defense, drones & munitions",
+      "keywords": ["ammunition shortage", "drone production", "counter-drone", "artillery shells", "defense spending NATO", "missile production"],
+      "tickers": {
+        "US": ["AVAV", "KTOS", "RCAT", "ONDS", "LMT", "NOC"],
+        "EU": ["RHM.DE", "HAG.DE", "R3NK.DE", "SAAB-B.ST", "KOG.OL", "BA.L", "LDO.MI", "THEON.AS", "EXA.PA", "CSG.AS"],
+        "ASIA": ["012450.KS", "079550.KS", "7011.T", "064350.KS"]
+      }
+    },
+    {
+      "name": "Rare earths & critical minerals",
+      "keywords": ["rare earth export", "rare earth magnets", "gallium germanium", "critical minerals shortage", "antimony", "tungsten"],
+      "tickers": {
+        "US": ["MP", "USAR", "UAMY", "NB", "ALM"],
+        "EU": ["AMG.AS", "ALM.AX"],
+        "ASIA": ["LYC.AX", "ILU.AX", "600111.SS", "ARU.AX"]
+      }
+    },
+    {
+      "name": "Space & satellite connectivity",
+      "keywords": ["satellite launch capacity", "direct-to-device satellite", "space defense", "launch backlog"],
+      "tickers": {
+        "US": ["RKLB", "ASTS", "PL", "LUNR", "IRDM"],
+        "EU": ["SESG.PA", "ETL.PA", "OHB.DE", "AVIO.MI"],
+        "ASIA": ["9348.T"]
+      }
+    },
+    {
+      "name": "Robotics & humanoid components",
+      "keywords": ["humanoid robot", "harmonic reducer", "robot actuators", "physical AI"],
+      "tickers": {
+        "US": ["TER", "ISRG", "SYM"],
+        "EU": ["SHA0.DE", "HEXA-B.ST"],
+        "ASIA": ["6324.T", "6268.T", "6954.T", "6506.T", "688017.SS", "277810.KQ"]
+      }
+    },
+    {
+      "name": "Copper & electrification metals",
+      "keywords": ["copper shortage", "copper deficit", "copper smelter"],
+      "tickers": {
+        "US": ["FCX", "SCCO", "HBM"],
+        "EU": ["NDA.DE", "BOL.ST", "ANTO.L", "KGH.WA"],
+        "ASIA": ["5713.T", "SFR.AX"]
+      }
+    },
+    {
+      "name": "Onsite power & gas turbines",
+      "keywords": ["gas turbine backlog", "turbine shortage", "behind-the-meter power", "fuel cells data center"],
+      "tickers": {
+        "US": ["GEV", "BE", "CAT", "FTAI"],
+        "EU": ["ENR.DE", "WRT1V.HE"],
+        "ASIA": ["7011.T", "034020.KS"]
+      }
+    },
+    {
+      "name": "Quantum computing",
+      "keywords": ["quantum computing breakthrough", "quantum error correction", "post-quantum cryptography"],
+      "tickers": {
+        "US": ["IONQ", "RGTI", "QBTS", "QUBT"],
+        "EU": ["IQE.L"],
+        "ASIA": []
+      }
+    }
+  ]
+}

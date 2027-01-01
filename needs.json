@@ -1,0 +1,724 @@
+{
+ "_comment": "Demand drivers -> what they need -> what THAT needs. Deeper layers = less crowded, earlier. 'terms' are searched in SEC filings to measure if companies start talking about it; 'tickers' are global candidates (Yahoo symbols). Add your own nodes; the scanner also auto-discovers companies that newly mention each term. 'context' = driver words; each need is also measured as co-mention with the driver (need AND driver in the same filing), which the backtest showed catches needs whose words were already common (e.g. 800G optics before AAOI's 2023 run).",
+ "drivers": [
+  {
+   "driver": "AI data center buildout",
+   "context": [
+    "\"artificial intelligence\"",
+    "\"data center\""
+   ],
+   "needs": [
+    {
+     "need": "HBM memory",
+     "layer": 1,
+     "terms": [
+      "\"high bandwidth memory\"",
+      "\"HBM4\""
+     ],
+     "tickers": [
+      "000660.KS",
+      "MU",
+      "005930.KS"
+     ],
+     "needs": [
+      {
+       "need": "TC bonders / hybrid bonding",
+       "layer": 2,
+       "terms": [
+        "\"hybrid bonding\"",
+        "\"thermocompression bonding\""
+       ],
+       "tickers": [
+        "BESI.AS",
+        "042700.KS",
+        "KLIC",
+        "ASM.AS",
+        "6146.T"
+       ]
+      },
+      {
+       "need": "HBM / AI chip test",
+       "layer": 2,
+       "terms": [
+        "\"burn-in\" \"AI\"",
+        "\"wafer-level burn-in\""
+       ],
+       "tickers": [
+        "6857.T",
+        "AEHR",
+        "FORM",
+        "TER",
+        "6223.TWO"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Advanced packaging (CoWoS)",
+     "layer": 1,
+     "terms": [
+      "\"CoWoS\"",
+      "\"advanced packaging\""
+     ],
+     "tickers": [
+      "3711.TW",
+      "AMKR",
+      "CAMT",
+      "ONTO"
+     ],
+     "needs": [
+      {
+       "need": "ABF / IC substrates",
+       "layer": 2,
+       "terms": [
+        "\"ABF substrate\"",
+        "\"IC substrate\""
+       ],
+       "tickers": [
+        "4062.T",
+        "3037.TW",
+        "ATS.VI",
+        "8046.TW"
+       ]
+      },
+      {
+       "need": "Glass core substrates",
+       "layer": 3,
+       "terms": [
+        "\"glass substrate\"",
+        "\"glass core\""
+       ],
+       "tickers": [
+        "011790.KS",
+        "LPK.DE",
+        "GLW",
+        "5214.T"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Optical interconnect",
+     "layer": 1,
+     "terms": [
+      "\"800G\"",
+      "\"1.6T\"",
+      "\"optical transceiver\""
+     ],
+     "tickers": [
+      "300308.SZ",
+      "300502.SZ",
+      "AAOI",
+      "COHR",
+      "FN",
+      "CIEN"
+     ],
+     "needs": [
+      {
+       "need": "Co-packaged optics",
+       "layer": 2,
+       "terms": [
+        "\"co-packaged optics\""
+       ],
+       "tickers": [
+        "AVGO",
+        "SIVE.ST",
+        "POET",
+        "LWLG",
+        "FN"
+       ]
+      },
+      {
+       "need": "InP lasers & substrates",
+       "layer": 3,
+       "terms": [
+        "\"indium phosphide\"",
+        "\"EML\" laser"
+       ],
+       "tickers": [
+        "AXTI",
+        "LITE",
+        "IQE.L",
+        "5802.T",
+        "COHR"
+       ]
+      },
+      {
+       "need": "Fiber, connectors & cable",
+       "layer": 2,
+       "terms": [
+        "\"hollow core fiber\"",
+        "\"MPO\" connector",
+        "\"optical fiber\" shortage"
+       ],
+       "tickers": [
+        "GLW",
+        "5803.T",
+        "5801.T",
+        "PRY.MI",
+        "601869.SS",
+        "APH"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Copper interconnect (AECs)",
+     "layer": 2,
+     "terms": [
+      "\"active electrical cable\""
+     ],
+     "tickers": [
+      "CRDO",
+      "ALAB",
+      "APH",
+      "MRVL"
+     ]
+    },
+    {
+     "need": "800V DC rack power & GaN/SiC",
+     "layer": 2,
+     "terms": [
+      "\"800 VDC\"",
+      "\"800V DC\"",
+      "\"solid-state transformer\""
+     ],
+     "tickers": [
+      "NVTS",
+      "IFX.DE",
+      "STMMI.MI",
+      "2308.TW",
+      "VRT",
+      "MPWR",
+      "WOLF"
+     ]
+    },
+    {
+     "need": "Liquid cooling",
+     "layer": 1,
+     "terms": [
+      "\"liquid cooling\"",
+      "\"coolant distribution unit\""
+     ],
+     "tickers": [
+      "VRT",
+      "3017.TW",
+      "3324.TWO",
+      "MOD",
+      "NVT",
+      "ALFA.ST"
+     ],
+     "needs": [
+      {
+       "need": "Quick disconnects, cold plates, pumps",
+       "layer": 3,
+       "terms": [
+        "\"cold plate\"",
+        "\"quick disconnect\""
+       ],
+       "tickers": [
+        "PH",
+        "XYL",
+        "6230.TW",
+        "MTRS.ST"
+       ]
+      },
+      {
+       "need": "Chillers & heat rejection",
+       "layer": 2,
+       "terms": [
+        "\"chiller\" \"data center\""
+       ],
+       "tickers": [
+        "TT",
+        "CARR",
+        "6367.T",
+        "JCI"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Grid connection & transformers",
+     "layer": 1,
+     "terms": [
+      "\"interconnection queue\"",
+      "\"transformer shortage\"",
+      "\"large power transformer\""
+     ],
+     "tickers": [
+      "267260.KS",
+      "298040.KS",
+      "010120.KS",
+      "6501.T",
+      "ENR.DE",
+      "HPS-A.TO",
+      "POWL"
+     ],
+     "needs": [
+      {
+       "need": "Grain-oriented electrical steel",
+       "layer": 3,
+       "terms": [
+        "\"grain-oriented electrical steel\"",
+        "\"electrical steel\""
+       ],
+       "tickers": [
+        "CLF",
+        "5401.T",
+        "005490.KS",
+        "TKA.DE"
+       ]
+      },
+      {
+       "need": "HV cables",
+       "layer": 2,
+       "terms": [
+        "\"HVDC\" cable",
+        "\"high-voltage cable\""
+       ],
+       "tickers": [
+        "PRY.MI",
+        "NEX.PA",
+        "NKT.CO",
+        "006260.KS"
+       ]
+      },
+      {
+       "need": "Switchgear & breakers",
+       "layer": 2,
+       "terms": [
+        "\"switchgear\" \"data center\""
+       ],
+       "tickers": [
+        "POWL",
+        "SU.PA",
+        "ABBN.SW",
+        "ETN",
+        "6503.T"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Onsite / behind-the-meter power",
+     "layer": 1,
+     "terms": [
+      "\"behind-the-meter\"",
+      "\"onsite power\"",
+      "\"bridge power\""
+     ],
+     "tickers": [
+      "GEV",
+      "BE",
+      "CAT",
+      "WRT1V.HE",
+      "FTAI"
+     ],
+     "needs": [
+      {
+       "need": "Turbine blades & superalloy castings",
+       "layer": 3,
+       "terms": [
+        "\"turbine blades\"",
+        "\"superalloy\""
+       ],
+       "tickers": [
+        "HWM",
+        "ATI",
+        "CRS",
+        "5726.T"
+       ]
+      },
+      {
+       "need": "Grid batteries (BESS)",
+       "layer": 2,
+       "terms": [
+        "\"battery energy storage\" \"data center\""
+       ],
+       "tickers": [
+        "FLNC",
+        "EOSE",
+        "TSLA",
+        "373220.KS"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Data center construction & electrical contractors",
+     "layer": 2,
+     "terms": [
+      "\"data center\" backlog \"electrical\""
+     ],
+     "tickers": [
+      "FIX",
+      "EME",
+      "STRL",
+      "AGX",
+      "PWR",
+      "SPIE.PA"
+     ]
+    },
+    {
+     "need": "Enterprise SSD / NAND / HDD",
+     "layer": 1,
+     "terms": [
+      "\"enterprise SSD\"",
+      "\"nearline\""
+     ],
+     "tickers": [
+      "SNDK",
+      "285A.T",
+      "WDC",
+      "STX",
+      "000660.KS"
+     ]
+    }
+   ]
+  },
+  {
+   "driver": "European & US rearmament",
+   "context": [
+    "\"defense\""
+   ],
+   "needs": [
+    {
+     "need": "Munitions & energetics",
+     "layer": 1,
+     "terms": [
+      "\"155mm\"",
+      "\"energetics\"",
+      "\"nitrocellulose\""
+     ],
+     "tickers": [
+      "RHM.DE",
+      "CHG.L",
+      "GD",
+      "CSG.AS"
+     ],
+     "needs": [
+      {
+       "need": "Solid rocket motors",
+       "layer": 2,
+       "terms": [
+        "\"solid rocket motor\""
+       ],
+       "tickers": [
+        "NOC",
+        "LHX",
+        "AVIO.MI"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Drones & counter-drone",
+     "layer": 1,
+     "terms": [
+      "\"counter-UAS\"",
+      "\"loitering munition\"",
+      "\"counter-drone\""
+     ],
+     "tickers": [
+      "AVAV",
+      "KTOS",
+      "RCAT",
+      "ONDS",
+      "DRO.AX",
+      "HAG.DE",
+      "THEON.AS"
+     ],
+     "needs": [
+      {
+       "need": "Thermal imaging & night vision",
+       "layer": 2,
+       "terms": [
+        "\"thermal imaging\"",
+        "\"image intensifier\""
+       ],
+       "tickers": [
+        "THEON.AS",
+        "TDY",
+        "EXA.PA"
+       ]
+      }
+     ]
+    },
+    {
+     "need": "Rare earth magnets",
+     "layer": 2,
+     "terms": [
+      "\"rare earth magnet\"",
+      "\"rare earth magnets\""
+     ],
+     "tickers": [
+      "MP",
+      "LYC.AX",
+      "NEO.TO",
+      "USAR",
+      "ARU.AX"
+     ]
+    },
+    {
+     "need": "Gallium, germanium, antimony, tungsten",
+     "layer": 3,
+     "terms": [
+      "\"gallium\" supply",
+      "\"antimony\"",
+      "\"tungsten\" supply"
+     ],
+     "tickers": [
+      "UMI.BR",
+      "VNP.TO",
+      "UAMY",
+      "PPTA",
+      "ALM.AX"
+     ]
+    },
+    {
+     "need": "Titanium",
+     "layer": 3,
+     "terms": [
+      "\"titanium sponge\""
+     ],
+     "tickers": [
+      "IPX",
+      "5727.T",
+      "5726.T",
+      "ATI"
+     ]
+    },
+    {
+     "need": "Naval shipbuilding",
+     "layer": 1,
+     "terms": [
+      "\"shipbuilding\" capacity"
+     ],
+     "tickers": [
+      "042660.KS",
+      "329180.KS",
+      "FCT.MI",
+      "HII",
+      "KOG.OL"
+     ]
+    }
+   ]
+  },
+  {
+   "driver": "Humanoid robots & physical AI",
+   "context": [
+    "\"humanoid\"",
+    "\"robotics\""
+   ],
+   "needs": [
+    {
+     "need": "Actuators: harmonic reducers & roller screws",
+     "layer": 2,
+     "terms": [
+      "\"harmonic reducer\"",
+      "\"roller screw\"",
+      "\"actuators\" humanoid"
+     ],
+     "tickers": [
+      "6324.T",
+      "688017.SS",
+      "6481.T",
+      "2049.TW",
+      "SHA0.DE",
+      "TKR",
+      "6268.T"
+     ]
+    },
+    {
+     "need": "Frameless motors & tactile sensors",
+     "layer": 3,
+     "terms": [
+      "\"frameless motor\"",
+      "\"tactile sensor\""
+     ],
+     "tickers": [
+      "RRX",
+      "6594.T",
+      "6758.T"
+     ]
+    },
+    {
+     "need": "Edge AI compute & vision",
+     "layer": 2,
+     "terms": [
+      "\"physical AI\"",
+      "\"humanoid\""
+     ],
+     "tickers": [
+      "AMBA",
+      "HSAI",
+      "OUST",
+      "NXPI"
+     ]
+    }
+   ]
+  },
+  {
+   "driver": "Nuclear renaissance",
+   "context": [
+    "\"nuclear\""
+   ],
+   "needs": [
+    {
+     "need": "Enrichment & HALEU",
+     "layer": 2,
+     "terms": [
+      "\"HALEU\"",
+      "\"enrichment capacity\""
+     ],
+     "tickers": [
+      "LEU",
+      "CCJ",
+      "KAP.L",
+      "ASPI"
+     ]
+    },
+    {
+     "need": "SMR components & forgings",
+     "layer": 2,
+     "terms": [
+      "\"small modular reactor\"",
+      "\"reactor pressure vessel\""
+     ],
+     "tickers": [
+      "BWXT",
+      "034020.KS",
+      "CW",
+      "7011.T",
+      "RR.L",
+      "SMR",
+      "OKLO"
+     ]
+    },
+    {
+     "need": "Zirconium & fuel fabrication",
+     "layer": 3,
+     "terms": [
+      "\"zirconium\" nuclear",
+      "\"TRISO\""
+     ],
+     "tickers": [
+      "ATI",
+      "BWXT",
+      "NNE"
+     ]
+    }
+   ]
+  },
+  {
+   "driver": "GLP-1 / obesity drugs",
+   "context": [
+    "\"GLP-1\""
+   ],
+   "needs": [
+    {
+     "need": "Fill-finish & autoinjectors",
+     "layer": 2,
+     "terms": [
+      "\"fill-finish\"",
+      "\"autoinjector\""
+     ],
+     "tickers": [
+      "YPSN.SW",
+      "WST",
+      "STVN",
+      "GXI.DE",
+      "207940.KS",
+      "LONN.SW"
+     ]
+    },
+    {
+     "need": "Peptide API manufacturing",
+     "layer": 2,
+     "terms": [
+      "\"peptide\" manufacturing capacity",
+      "\"oral GLP-1\""
+     ],
+     "tickers": [
+      "BANB.SW",
+      "PPGN.SW",
+      "LONN.SW",
+      "207940.KS"
+     ]
+    }
+   ]
+  },
+  {
+   "driver": "Quantum computing",
+   "context": [
+    "\"quantum\""
+   ],
+   "needs": [
+    {
+     "need": "Cryogenics & dilution refrigerators",
+     "layer": 2,
+     "terms": [
+      "\"dilution refrigerator\"",
+      "\"helium-3\""
+     ],
+     "tickers": [
+      "OXIG.L",
+      "LIN",
+      "AI.PA"
+     ]
+    },
+    {
+     "need": "Post-quantum cryptography",
+     "layer": 2,
+     "terms": [
+      "\"post-quantum\""
+     ],
+     "tickers": [
+      "LAES",
+      "ALLIX.PA",
+      "YSN.DE",
+      "PANW"
+     ]
+    }
+   ]
+  },
+  {
+   "driver": "Satellite & space infrastructure",
+   "context": [
+    "\"satellite\""
+   ],
+   "needs": [
+    {
+     "need": "Direct-to-device connectivity",
+     "layer": 1,
+     "terms": [
+      "\"direct-to-device\"",
+      "\"direct-to-cell\""
+     ],
+     "tickers": [
+      "ASTS",
+      "IRDM",
+      "SESG.PA",
+      "GSAT"
+     ]
+    },
+    {
+     "need": "Launch capacity & space components",
+     "layer": 2,
+     "terms": [
+      "\"launch capacity\"",
+      "\"satellite bus\""
+     ],
+     "tickers": [
+      "RKLB",
+      "AVIO.MI",
+      "OHB.DE",
+      "9348.T",
+      "RDW"
+     ]
+    }
+   ]
+  }
+ ]
+}

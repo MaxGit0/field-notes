@@ -1,0 +1,84 @@
+name: daily
+
+on:
+  schedule:
+    - cron: "30 5 * * 1-5"   # weekdays 05:30 UTC (before EU open)
+  workflow_dispatch: {}       # "Run workflow" button (also in the GitHub mobile app)
+
+permissions:
+  contents: write   # commit history/picks.csv (forward track record)
+  issues: write     # daily digest as an issue -> push notification in the GitHub app
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore SEC cache (past months never change)
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/edgar
+            .cache/facts
+          key: sec-${{ github.run_id }}
+          restore-keys: sec-
+      - name: Run scanner
+        run: |
+          python scanner.py --out reports --expand 1 --record \
+            --summary reports/summary.md \
+            --site-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+      - name: Save track record
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history/
+          git diff --cached --quiet || git commit -m "picks $(date -u +%F) [skip ci]"
+          git push || true
+      - name: Daily digest issue (GitHub app notifies you)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create daily-scan --color 2f5bea 2>/dev/null || true
+          # close yesterday's digest so only one is open
+          for n in $(gh issue list --label daily-scan --state open --json number -q '.[].number'); do
+            gh issue close "$n" >/dev/null
+          done
+          gh issue create --title "Notes $(date -u +%F)" --label daily-scan --body-file reports/summary.md
+      - name: Optional push via ntfy.sh (set repo secret NTFY_TOPIC)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        if: env.NTFY_TOPIC != ''
+        run: |
+          curl -s -H "Title: Notes $(date -u +%F)" -H "Markdown: yes" \
+            -H "Click: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/" \
+            --data-binary @reports/summary.md "https://ntfy.sh/$NTFY_TOPIC" >/dev/null
+      - name: Build site
+        run: |
+          mkdir -p site
+          cp "$(ls -t reports/bottlenecks-*.html | head -1)" site/index.html
+          cp "$(ls -t reports/candidates-*.csv | head -1)" site/candidates.csv
+          cp "$(ls -t reports/emerging-*.json | head -1)" site/emerging.json
+          [ -f optimize_report.md ] && cp optimize_report.md site/ || true
+          [ -f niche_report.md ] && cp niche_report.md site/ || true
+          [ -f portfolio_backtest.html ] && cp portfolio_backtest.html site/ || true
+          printf "User-agent: *\nDisallow: /\n" > site/robots.txt
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

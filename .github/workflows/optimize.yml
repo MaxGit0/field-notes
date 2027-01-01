@@ -1,0 +1,42 @@
+name: monthly
+
+on:
+  schedule:
+    - cron: "0 3 2 * *"      # 2nd of every month, 03:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # commit the new params.json + optimize_report.md
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore SEC cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/edgar
+            .cache/facts
+          key: sec-${{ github.run_id }}
+          restore-keys: sec-
+      - name: Rebuild past-data set and search rules (walk-forward)
+        run: |
+          python optimize.py all
+          python niche_select.py all
+          python backtest_portfolio.py
+          cp reports/portfolio_backtest.html portfolio_backtest.html
+      - name: Commit new rules
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add params.json optimize_report.md niche_report.md portfolio_backtest.html
+          git diff --cached --quiet || git commit -m "re-optimised rules $(date -u +%F) [skip ci]"
+          git push

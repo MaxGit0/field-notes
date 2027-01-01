@@ -1,0 +1,6 @@
+reports/
+site/
+.venv/
+.cache/
+__pycache__/
+*.log

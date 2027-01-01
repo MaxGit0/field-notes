@@ -1,0 +1,23 @@
+{
+ "_comment": "Generic catalog of physical components / inputs across industries. The SAME list is used for every driver (no hindsight picking). Add items freely.",
+ "components": [
+  "GPU", "ASIC", "FPGA", "CPU", "DRAM", "NAND", "HBM", "SRAM", "flash memory", "SSD", "hard disk drive",
+  "substrate", "wafer", "photoresist", "lithography", "advanced packaging", "interposer", "printed circuit board",
+  "connector", "copper cable", "optical transceiver", "laser", "photodetector", "optical fiber", "silicon photonics",
+  "silicon carbide", "gallium nitride", "power semiconductor", "capacitor", "inductor", "sensor", "lidar", "camera module",
+  "display", "battery cell", "cathode", "anode", "separator", "electrolyte",
+  "transformer", "switchgear", "circuit breaker", "generator", "gas turbine", "steam turbine", "fuel cell", "battery storage",
+  "inverter", "uninterruptible power", "power supply", "busway", "high-voltage cable", "substation", "transmission line",
+  "diesel generator", "microgrid", "small modular reactor", "solar panel", "wind turbine",
+  "liquid cooling", "chiller", "heat exchanger", "cooling tower", "heat pump", "pump", "valve", "compressor", "cold plate",
+  "bearing", "gearbox", "reducer", "actuator", "electric motor", "servo", "ball screw", "roller screw", "hydraulic", "casting",
+  "forging", "machining", "robot arm",
+  "copper", "aluminum", "electrical steel", "titanium", "nickel", "cobalt", "lithium", "graphite", "rare earth", "magnet",
+  "tungsten", "gallium", "germanium", "indium phosphide", "helium", "neon", "polysilicon", "quartz", "glass substrate",
+  "carbon fiber", "specialty chemicals", "uranium", "enrichment", "zirconium", "cement", "industrial gases",
+  "data center", "water", "construction", "skilled labor", "natural gas", "pipeline", "LNG", "interconnection",
+  "fiber network", "satellite", "launch", "spectrum",
+  "munitions", "explosives", "propellant", "rocket motor", "radar", "night vision", "thermal imaging", "armor", "drone",
+  "fill-finish", "bioreactor", "peptide", "autoinjector", "syringe", "vial", "active pharmaceutical ingredient", "cold chain"
+ ]
+}

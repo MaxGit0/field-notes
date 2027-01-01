@@ -1,0 +1,48 @@
+need,ticker,signal,hot,px_at_signal,peak_after_signal_x,now_vs_signal_x,12m_after_signal_x,peak_after_hot_x,lead_months
+Generative AI (driver),NVDA,2021-07,2020-09,19.37909698486328,11.8,7.1,0.93,17.0,-10.0
+Generative AI (driver),SMCI,2021-07,2022-12,3.803999900817871,26.6,6.9,1.42,12.3,17.0
+HBM memory,000660.KS,2024-01,2025-10,129885.7109375,20.0,8.7,1.49,4.8,21.0
+HBM memory,MU,2024-01,2021-02,85.02733612060547,13.6,8.2,1.07,12.9,-35.0
+HBM memory,042700.KS,2024-01,2020-12,57798.47265625,6.4,2.8,1.94,42.7,-37.0
+AI optics 800G / CPO,AAOI,never,2023-06,,,,,27.6,
+AI optics 800G / CPO,300308.SZ,never,2023-03,,,,,21.8,
+AI optics 800G / CPO,LITE,never,2025-09,,,,,6.0,
+AI optics 800G / CPO,FN,never,2025-10,,,,,1.6,
+Data center liquid cooling,VRT,2020-09,2020-09,17.214906692504883,19.4,10.5,1.39,19.4,0.0
+Data center liquid cooling,3017.TW,2020-09,2019-04,59.05225372314453,58.2,40.4,1.23,95.3,-17.0
+Data center liquid cooling,MOD,2020-09,2020-11,6.25,44.6,40.6,1.81,25.5,2.0
+Advanced packaging (CoWoS),BESI.AS,2021-04,2026-05,56.96565246582031,5.0,2.4,0.9,1.0,61.0
+Advanced packaging (CoWoS),CAMT,2021-04,2023-08,33.50910949707031,5.7,2.3,0.87,3.2,28.0
+Advanced packaging (CoWoS),6146.T,2021-04,2023-07,10921.90234375,7.4,4.3,0.93,3.1,27.0
+Grid / transformers,267260.KS,2021-07,2020-09,22306.71484375,55.8,25.8,1.17,85.8,-10.0
+Grid / transformers,POWL,2021-07,2023-03,8.860030174255371,32.3,17.7,0.86,20.6,20.0
+Grid / transformers,ENR.DE,2021-07,2024-04,22.725358963012695,7.9,6.2,0.71,9.4,33.0
+Grid / transformers,6501.T,2021-07,no 2x move,1149.7747802734375,5.2,5.2,1.09,,
+Nuclear SMR / fuel,CCJ,2022-05,2025-09,24.17003059387207,5.1,2.7,1.14,1.5,40.0
+Nuclear SMR / fuel,LEU,2022-05,2019-12,25.59000015258789,14.4,3.0,1.15,53.4,-29.0
+Nuclear SMR / fuel,SMR,2022-05,2024-05,9.789999961853027,5.1,0.3,0.77,5.8,24.0
+Nuclear SMR / fuel,OKLO,2022-05,2024-11,9.65999984741211,13.7,2.0,1.11,5.6,30.0
+Onsite power for data centers,BE,never,2020-02,,,,,33.4,
+Onsite power for data centers,GEV,never,2025-01,,,,,3.2,
+Rare earth magnets,MP,2025-01,2020-12,21.959999084472656,3.2,1.9,2.68,2.2,-49.0
+Rare earth magnets,LYC.AX,2025-01,2020-12,6.329999923706055,3.0,2.7,2.35,4.8,-49.0
+Counter-drone / drones,AVAV,2021-03,2018-09,116.05999755859375,3.2,1.1,0.81,3.3,-30.0
+Counter-drone / drones,KTOS,2021-03,2025-08,27.280000686645508,3.8,1.2,0.75,1.6,53.0
+Counter-drone / drones,RCAT,2021-03,2019-06,4.659999847412109,3.1,0.5,0.43,3.0,-21.0
+Counter-drone / drones,ONDS,2021-03,2024-04,9.6899995803833,1.4,0.5,0.75,15.8,37.0
+Quantum error correction,IONQ,2021-08,2021-11,9.989999771118164,7.2,3.4,0.59,3.0,3.0
+Quantum error correction,RGTI,2021-08,2023-07,9.6850004196167,4.6,1.1,0.41,17.8,23.0
+Quantum error correction,QBTS,2021-08,2024-03,9.770000457763672,3.8,0.9,0.68,18.2,31.0
+Satellite direct-to-device,ASTS,2022-03,2024-07,9.979999542236328,11.4,2.5,0.51,5.5,28.0
+NAND / enterprise SSD,SNDK,never,2025-09,,,,,20.3,
+NAND / enterprise SSD,WDC,never,2025-09,,,,,5.3,
+NAND / enterprise SSD,STX,never,2025-09,,,,,4.1,
+"AI optics, co-mention with AI",AAOI,2020-12,2023-06,8.510000228881836,19.3,3.5,0.6,27.6,30.0
+"AI optics, co-mention with AI",300308.SZ,2020-12,2023-03,49.896278381347656,25.4,7.3,0.84,21.8,27.0
+"AI optics, co-mention with AI",LITE,2020-12,2025-09,94.80000305175781,10.2,6.5,1.12,6.0,57.0
+"AI optics, co-mention with AI",FN,2020-12,2025-10,77.58999633789062,8.8,4.3,1.53,1.6,58.0
+"Onsite power, co-mention with data center",BE,2021-02,2020-02,28.530000686645508,10.6,7.4,0.78,33.4,-12.0
+"Onsite power, co-mention with data center",GEV,2021-02,2025-01,136.09490966796875,8.6,5.9,2.23,3.2,47.0
+"NAND/SSD, co-mention with AI",SNDK,2022-07,2025-09,5.856249809265137,48.5,14.6,13.56,20.3,38.0
+"NAND/SSD, co-mention with AI",WDC,2022-07,2025-09,36.91203308105469,17.3,9.6,0.87,5.3,38.0
+"NAND/SSD, co-mention with AI",STX,2022-07,2025-09,70.99688720703125,13.6,8.5,0.83,4.1,38.0
